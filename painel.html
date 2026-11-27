@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu painel - Trilha EaD</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header id="topo"></header>
+
+  <main class="container">
+    <h1 id="saudacao">Olá!</h1>
+    <p class="meta"><span id="qtd-cursos">0</span> curso(s) · <span id="qtd-concluidos">0</span> concluído(s)</p>
+
+    <h2 class="secao" style="margin-top:24px">Meus cursos</h2>
+    <div id="meus-cursos" class="grade-cursos">
+      <p class="vazio">Carregando...</p>
+    </div>
+
+    <div class="caixa" style="margin-top:30px">
+      <h2>Minhas compras</h2>
+      <div id="pagamentos"><p class="vazio">Carregando...</p></div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/cache.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/painel.js"></script>
+</body>
+</html>
